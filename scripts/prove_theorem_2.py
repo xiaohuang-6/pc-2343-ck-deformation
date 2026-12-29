@@ -4,8 +4,8 @@ and cut-safe minimal-deformation algebra for:
   - (L=2, m=4) pure YM (reproduces arXiv:2312.04319: 14->2 global, cut-(a) 6->1)
   - (L=3, m=2+q) Sudakov (reproduces arXiv:2410.17041: 58->3 global, 9 spanning cuts,
     cut-(1) 7->2, cuts-(1,2,3) 36->3, cut-(8) leakage)
-  - (L=3, m=4) pure YM (PC-2343: tests directly whether the planar triple box T_TB and
-    planar tennis court T_TC can serve as the two independent master deformations!)
+  - (L=3, m=4) pure YM (PC-2343: maps cut-safe Jacobi-triple propagation for the planar triple box
+    T_TB and planar tennis court T_TC; does NOT solve deformation coefficients against any cut.)
 """
 from __future__ import annotations
 

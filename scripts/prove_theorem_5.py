@@ -1,18 +1,20 @@
 #!/usr/bin/env python3
-"""Theorem 5: Exact structural verdict on PC-2343 —
+"""Theorem 5: Exact Jacobi-triple propagation analysis on PC-2343 —
   1. Complete classification of the 16 bubble-/triangle-free topologies (9 non-zero-color 1PI
      BCJ 0808.4112/1004.0476 graphs + 1 zero-color 1PI + 6 1PR) and the 3 non-automorphism
      SU(N_c) zero-color graphs (#12, #13, #48), proved as 1-loop dressings of L2 #2.
   2. Exact 2-loop -> 3-loop cut inheritance vs genuinely new 3-loop cuts (2410.17041 Fig. 20-21
      analogue for four-gluon scattering).
-  3. Exact analysis of the canonical minimal pair L u C_TC (|T| = 24 = 22 planar + 2 non-planar,
-     disjoint 10 + 14):
-       (a) Exact derivation DAG showing {TB=#60, TC=#87} + {2 non-planar = 0} generates 22/22
-           planar topologies with 0 forced non-planar collisions and strict mutual independence;
+  3. Exact topology-level cut-safe Jacobi-triple propagation on the canonical minimal pair
+     L u C_TC (|T| = 24 = 22 planar + 2 non-planar, disjoint 10 + 14):
+       (a) Exact derivation DAG showing {TB=#60, TC=#87} + {2 non-planar = 0} spans 22/22
+           planar topologies via rewrite propagation with 0 forced non-planar collisions;
        (b) Exact strict non-closure without setting non-planar deformations to 0 (12/24 covered,
-           10 planar missing, minimum full-set masters = 3);
-       (c) Exact connected-component & independent-master verification via exact integer/F_p
-           checks, plus propagator-divisibility mass-dimension feasibility bound (8 - 2k)!
+           10 planar missing, minimum full-set rewrite-spanning masters = 3);
+       (c) Exact connected-component check plus propagator-divisibility mass-dimension
+           feasibility bound (8 - 2k).
+     SCOPE NOTE: No script fits deformation coefficients Delta_TB, Delta_TC to any unitarity cut,
+     so whether TB and TC can restore the spanning cuts is NOT tested and remains open.
   4. Honest audit of the 2410.17041 benchmark (why our greedy engine found 2 masters [23, 46]
      vs 3 published masters (1),(2),(3): bubble/triangle/symmetry choice).
   5. Exact 80-dps python-flint Arb loop-order comparison table (L=1, 2, 3 ladder cuts).
@@ -328,7 +330,7 @@ def main():
     cl_b4_np0, _ = pt2.rewrite_closure({tb_id, tc_id} | np_b4, al_b4)
 
     result = {
-        "theorem": "Theorem 5: Exact verdict on PC-2343 (TB & TC as two independent master deformations)",
+        "theorem": "Theorem 5: Cut-safe Jacobi-triple propagation analysis for TB & TC on PC-2343 (no cut-fitting ansatz solved)",
         "elapsed_s": round(time.time() - t0, 3),
         "nbt_16_classification": {
             "total": len(nbt_detail),
@@ -391,10 +393,12 @@ def main():
         },
         "ladder_dL_scaling_80dps": ladder_scaling,
         "verdict_summary": {
-            "answer_if_nonplanar_deformations_set_to_zero": "YES (independent 2-master generating basis for all planar topologies in all 13/13 LADDER+TC pairs; 0 forced non-planar collisions in L u C_TC)",
-            "answer_without_setting_nonplanar_zero": "NO (strict closure leaves 10 planar + 2 non-planar missing in L u C_TC; exact minimum full-set master count = 3)",
+            "scope": "cut-safe Jacobi-triple propagation (topology-level rewrite spanning) ONLY; no deformation ansatz coefficients are determined from or tested against any unitarity cut, so the two-master deformation question of PC-2343 remains OPEN",
+            "answer_if_nonplanar_deformations_set_to_zero": "YES (Jacobi-triple propagation only: strict_indep=13/13 and pl_miss_np0=0 in all 13/13 LADDER+TC pairs; however, np0_indep=3/13, and only 2/13 also have np_forced=0, including L u C_TC with 22/22 planar covered and 0 forced non-planar collisions; does NOT test cut restoration)",
+            "answer_without_setting_nonplanar_zero": "NO (Jacobi-triple propagation only: strict closure leaves 10 planar + 2 non-planar missing in L u C_TC; exact minimum full-set rewrite-spanning master count = 3; does NOT test cut restoration)",
             "full_offshell_integrand_constructed": False,
-            "note": "Exact full-color local d-dim off-shell 3-loop 4-gluon integrand N_i = n_i + Delta_i (millions of dim-8 ansatz parameters) remains open; cut-leakage propagator divisibility also restricts residual mass dimension of Delta_TB, Delta_TC.",
+            "deformation_ansatz_solved_against_cuts": False,
+            "note": "No script determines deformation coefficients Delta_TB, Delta_TC from any spanning cut. Exact full-color local d-dim off-shell 3-loop 4-gluon integrand N_i = n_i + Delta_i (255,510 raw dim-8 monomials/master; 24,273,450 naive 95-topology) remains open; cut-leakage propagator divisibility also restricts residual mass dimension of Delta_TB, Delta_TC.",
         },
     }
 

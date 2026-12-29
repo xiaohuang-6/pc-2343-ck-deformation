@@ -1,6 +1,6 @@
 {
-  "theorem": "Theorem 5: Exact verdict on PC-2343 (TB & TC as two independent master deformations)",
-  "elapsed_s": 1.242,
+  "theorem": "Theorem 5: Cut-safe Jacobi-triple propagation analysis for TB & TC on PC-2343 (no cut-fitting ansatz solved)",
+  "elapsed_s": 1.331,
   "nbt_16_classification": {
     "total": 16,
     "n_1pi": 10,
@@ -874,9 +874,11 @@
     }
   ],
   "verdict_summary": {
-    "answer_if_nonplanar_deformations_set_to_zero": "YES (independent 2-master generating basis for all planar topologies in all 13/13 LADDER+TC pairs; 0 forced non-planar collisions in L u C_TC)",
-    "answer_without_setting_nonplanar_zero": "NO (strict closure leaves 10 planar + 2 non-planar missing in L u C_TC; exact minimum full-set master count = 3)",
+    "scope": "cut-safe Jacobi-triple propagation (topology-level rewrite spanning) ONLY; no deformation ansatz coefficients are determined from or tested against any unitarity cut, so the two-master deformation question of PC-2343 remains OPEN",
+    "answer_if_nonplanar_deformations_set_to_zero": "YES (Jacobi-triple propagation only: strict_indep=13/13 and pl_miss_np0=0 in all 13/13 LADDER+TC pairs; however, np0_indep=3/13, and only 2/13 also have np_forced=0, including L u C_TC with 22/22 planar covered and 0 forced non-planar collisions; does NOT test cut restoration)",
+    "answer_without_setting_nonplanar_zero": "NO (Jacobi-triple propagation only: strict closure leaves 10 planar + 2 non-planar missing in L u C_TC; exact minimum full-set rewrite-spanning master count = 3; does NOT test cut restoration)",
     "full_offshell_integrand_constructed": false,
-    "note": "Exact full-color local d-dim off-shell 3-loop 4-gluon integrand N_i = n_i + Delta_i (millions of dim-8 ansatz parameters) remains open; cut-leakage propagator divisibility also restricts residual mass dimension of Delta_TB, Delta_TC."
+    "deformation_ansatz_solved_against_cuts": false,
+    "note": "No script determines deformation coefficients Delta_TB, Delta_TC from any spanning cut. Exact full-color local d-dim off-shell 3-loop 4-gluon integrand N_i = n_i + Delta_i (255,510 raw dim-8 monomials/master; 24,273,450 naive 95-topology) remains open; cut-leakage propagator divisibility also restricts residual mass dimension of Delta_TB, Delta_TC."
   }
 }
