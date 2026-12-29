@@ -1,0 +1,154 @@
+{
+  "theorem": "Theorem 3: Exact d-dim pure YM trees, 1/2-loop ladder cuts, and published minimal-deformation checks",
+  "elapsed_s": 4.454,
+  "a4_tree_tests": {
+    "d4": {
+      "ward_all_zero": true,
+      "kk_zero": true,
+      "bcj_s_u_zero": true,
+      "bcj_t_u_zero": true,
+      "A1234_in": "91/5",
+      "s_A1234_over_stu": "-728/25"
+    },
+    "d5": {
+      "ward_all_zero": true,
+      "kk_zero": true,
+      "bcj_s_u_zero": true,
+      "bcj_t_u_zero": true,
+      "A1234_in": "91/5",
+      "s_A1234_over_stu": "-728/25"
+    },
+    "d6": {
+      "ward_all_zero": true,
+      "kk_zero": true,
+      "bcj_s_u_zero": true,
+      "bcj_t_u_zero": true,
+      "A1234_in": "91/5",
+      "s_A1234_over_stu": "-728/25"
+    }
+  },
+  "a5_tree_tests_d5": {
+    "ward_all_5_zero": true,
+    "kk_zero": true,
+    "fundamental_bcj_zero": true,
+    "A5_12345": "704/735"
+  },
+  "form_factor_tree_tests": {
+    "F2_ward_zero": true,
+    "F3_ward_zero": true
+  },
+  "one_loop_s_double_cut": {
+    "all_out": {
+      "c0": "114/25",
+      "c1": "1",
+      "at_d4": "214/25",
+      "at_d2": "164/25",
+      "xi_independent_3_gauges": true
+    },
+    "all_in": {
+      "c0": "114/25",
+      "c1": "1",
+      "at_d4": "214/25",
+      "at_d2": "164/25",
+      "xi_independent_3_gauges": true
+    },
+    "mixed": {
+      "c0": "286/25",
+      "c1": "-1",
+      "at_d4": "186/25",
+      "at_d2": "236/25",
+      "xi_independent_3_gauges": true
+    }
+  },
+  "two_loop_cut_a_exact_d": {
+    "all_out": {
+      "c0": "194692/1625",
+      "c1": "4658/1625",
+      "c2": "248/1625",
+      "c2_scalar_factorized_bL": "-1",
+      "c2_scalar_factorized_bM": "-8/5",
+      "c2_scalar_factorized_bR": "31/325",
+      "c2_matches_scalar_product": true,
+      "at_d4": "217292/1625",
+      "at_d7_overdetermined_ok": true,
+      "xi_independent_2_gauges": true,
+      "arb_80dps_check_err": 1.235545600957382e-78,
+      "at_d4_float": 133.71815384615385,
+      "c2_float": 0.15261538461538462,
+      "scalar_bM_exact": "-8/5",
+      "scalar_bM_note": "Verified directly in T4: B_4(phi1,phi2,phi3,phi4) = 2*u/s = (u-t)/s - 1."
+    },
+    "all_in": {
+      "c0": "194692/1625",
+      "c1": "4658/1625",
+      "c2": "248/1625",
+      "c2_scalar_factorized_bL": "1",
+      "c2_scalar_factorized_bM": "-8/5",
+      "c2_scalar_factorized_bR": "-31/325",
+      "c2_matches_scalar_product": true,
+      "at_d4": "217292/1625",
+      "at_d7_overdetermined_ok": true,
+      "xi_independent_2_gauges": true,
+      "arb_80dps_check_err": 1.235545600957382e-78,
+      "at_d4_float": 133.71815384615385,
+      "c2_float": 0.15261538461538462,
+      "scalar_bM_exact": "-8/5",
+      "scalar_bM_note": "Verified directly in T4: B_4(phi1,phi2,phi3,phi4) = 2*u/s = (u-t)/s - 1."
+    },
+    "e12_e34_mixed": {
+      "c0": "305308/1625",
+      "c1": "-4658/1625",
+      "c2": "-248/1625",
+      "c2_scalar_factorized_bL": "-1",
+      "c2_scalar_factorized_bM": "-8/5",
+      "c2_scalar_factorized_bR": "-31/325",
+      "c2_matches_scalar_product": true,
+      "at_d4": "282708/1625",
+      "at_d7_overdetermined_ok": true,
+      "xi_independent_2_gauges": true,
+      "arb_80dps_check_err": 1.3704857366414974e-78,
+      "at_d4_float": 173.97415384615385,
+      "c2_float": -0.15261538461538462,
+      "scalar_bM_exact": "-8/5",
+      "scalar_bM_note": "Verified directly in T4: B_4(phi1,phi2,phi3,phi4) = 2*u/s = (u-t)/s - 1."
+    }
+  },
+  "two_loop_scalar_middle_identity": {
+    "s_m": "4",
+    "t_m": "-4/5",
+    "u_m": "-16/5",
+    "formula": "(u_m - t_m)/s_m - 1 = 2 u_m / s_m",
+    "predicted": "-8/5",
+    "actual": "-8/5",
+    "exact_match": true
+  },
+  "published_2312_04319_eq_5_2_symmetry_check": {
+    "D1_eps4": {
+      "hflip_exact_zero": true,
+      "vflip_exact_zero": true,
+      "hflip_residual_terms": 0,
+      "vflip_residual_terms": 0
+    },
+    "D2_eps2": {
+      "hflip_exact_zero": true,
+      "vflip_exact_zero": true,
+      "hflip_residual_terms": 0,
+      "vflip_residual_terms": 0
+    },
+    "D3_eps0_plus_4": {
+      "hflip_exact_zero": true,
+      "vflip_exact_zero": true,
+      "hflip_residual_terms": 0,
+      "vflip_residual_terms": 0
+    }
+  },
+  "published_2410_17041_eq_5_3_symmetry_check": {
+    "n_basis_terms": 31,
+    "n_coefficients_eq_5_3": 31,
+    "coeff_gcd": 1,
+    "coeff_l1_norm": 340,
+    "sym_fails": [],
+    "prop_l2sq_or_l3sq_fails": [],
+    "all_31_symmetric_and_divisible": true
+  }
+}

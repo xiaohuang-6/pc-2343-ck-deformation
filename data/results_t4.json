@@ -1,0 +1,172 @@
+{
+  "theorem": "Theorem 4: Exact d-dim 3-loop 4-gluon triple-ladder cut, TB/TC 10-prop maximal cuts, and ansatz counts",
+  "elapsed_s": 39.014,
+  "scalar_gluon_B4": {
+    "B4_g_g_phi_phi_simplified": "-2*e12 - 2*e12*t/s + 4*e1p2*e2p3/t + 4*e1p2*e2p3/s - 4*e1p3*e2p1/s + 4*e1p3*e2p3/t",
+    "B4_e12_coeff": "-2 - 2*t/s",
+    "B4_e12_coeff_in_u_s": "2*u/s",
+    "B4_phi_phi_phi_phi": "2*u/s",
+    "ward_1_zero": true,
+    "ward_2_zero": true,
+    "numeric_checks": [
+      {
+        "case": "in_12l1l2",
+        "value": "1",
+        "match": true
+      },
+      {
+        "case": "out_12l1l2",
+        "value": "-1",
+        "match": true
+      },
+      {
+        "case": "in_12l3l4",
+        "value": "-7/25",
+        "match": true
+      },
+      {
+        "case": "out_12l3l4",
+        "value": "7/25",
+        "match": true
+      },
+      {
+        "case": "in_34l3l4",
+        "value": "-31/325",
+        "match": true
+      }
+    ]
+  },
+  "three_loop_triple_ladder_cut": {
+    "all_out": {
+      "c0": "43355569/28125",
+      "c1": "-2008007/56250",
+      "c2": "-123142/28125",
+      "c3": "2448/3125",
+      "at_d4": "38779331/28125",
+      "at_d4_float": 1378.8206577777778,
+      "c3_float": 0.78336,
+      "bL": "-1",
+      "bM1": "-8/5",
+      "bM2": "-34/25",
+      "bR": "-9/25",
+      "scalar_product_matches_c3": true,
+      "at_d8_overdetermined_ok": true,
+      "xi_independent_2_gauges": true,
+      "arb_80dps_check_err": 1.3426543348756747e-77
+    },
+    "all_in": {
+      "c0": "43355569/28125",
+      "c1": "-2008007/56250",
+      "c2": "-123142/28125",
+      "c3": "2448/3125",
+      "at_d4": "38779331/28125",
+      "at_d4_float": 1378.8206577777778,
+      "c3_float": 0.78336,
+      "bL": "1",
+      "bM1": "-8/5",
+      "bM2": "-34/25",
+      "bR": "9/25",
+      "scalar_product_matches_c3": true,
+      "at_d8_overdetermined_ok": true,
+      "xi_independent_2_gauges": true,
+      "arb_80dps_check_err": 1.3426543348756747e-77
+    }
+  },
+  "maximal_10prop_cuts_qi": {
+    "triple_box_TB": {
+      "d_polynomial": "36*d - 72",
+      "degree_in_d": 1,
+      "at_d4": "72",
+      "at_d5": "108",
+      "at_d8_overdetermined_ok": true,
+      "xi_independent_2_gauges": true,
+      "coeff_d3": "0",
+      "coeff_d2": "0",
+      "coeff_d1": "36",
+      "coeff_d0": "-72"
+    },
+    "tennis_court_TC": {
+      "d_polynomial": "-128/3",
+      "degree_in_d": 0,
+      "at_d4": "-128/3",
+      "at_d5": "-128/3",
+      "at_d8_overdetermined_ok": true,
+      "xi_independent_2_gauges": true,
+      "coeff_d3": "0",
+      "coeff_d2": "0",
+      "coeff_d1": "0",
+      "coeff_d0": "-128/3"
+    }
+  },
+  "ansatz_dimensions": {
+    "benchmark_2312_04319_L2_m4": {
+      "n_scal": 11,
+      "n_ev": 4,
+      "part1_e4": 858,
+      "part2_e2": 6336,
+      "part3_e0": 2816,
+      "per_master": 10010,
+      "two_masters_total": 20020,
+      "delta1_e4_single": 66,
+      "delta1_e2_two_pairings": 352,
+      "delta1_e0": 256,
+      "matches_published": true
+    },
+    "benchmark_2410_17041_L3_m2q": {
+      "n_scal": 13,
+      "n_ev": 4,
+      "part1_e2": 1820,
+      "part2_e0": 7280,
+      "per_master": 9100,
+      "three_masters_total": 27300,
+      "delta1_part1_l2l3l4": 13,
+      "delta1_part2_l4_l2_or_l3_exact": 400,
+      "matches_published": true
+    },
+    "pc2343_L3_m4_dim8": {
+      "n_scal": 17,
+      "n_ev": 5,
+      "part1_e4": 14535,
+      "part2_e2": 145350,
+      "part3_e0": 95625,
+      "per_master": 255510,
+      "delta_by_propagator_count": {
+        "k=0_dim_rem=8": {
+          "e4_all3": 14535,
+          "e4_single_pair": 4845,
+          "e2_all6": 145350,
+          "e0": 95625,
+          "total_per_master": 255510
+        },
+        "k=1_dim_rem=6": {
+          "e4_all3": 2907,
+          "e4_single_pair": 969,
+          "e2_all6": 22950,
+          "e0": 10625,
+          "total_per_master": 36482
+        },
+        "k=2_dim_rem=4": {
+          "e4_all3": 459,
+          "e4_single_pair": 153,
+          "e2_all6": 2550,
+          "e0": 625,
+          "total_per_master": 3634
+        },
+        "k=3_dim_rem=2": {
+          "e4_all3": 51,
+          "e4_single_pair": 17,
+          "e2_all6": 150,
+          "e0": 0,
+          "total_per_master": 201
+        },
+        "k=4_dim_rem=0": {
+          "e4_all3": 3,
+          "e4_single_pair": 1,
+          "e2_all6": 0,
+          "e0": 0,
+          "total_per_master": 3
+        }
+      }
+    }
+  }
+}

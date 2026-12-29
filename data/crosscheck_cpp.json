@@ -1,0 +1,16 @@
+{
+  "counts": {"L1_m4": 3, "L2_m4": 14, "L3_m2q": 58, "L3_m4": 95, "L3_m4_1pi": 34, "L3_m4_bubble_free": 45, "L3_m4_nbt": 16, "L3_m4_jacobi_clean": 739, "L3_m4_jacobi_missing": 0},
+  "symmetry_TB": 4,
+  "symmetry_TC": 2,
+  "sym24_match": true,
+  "sym32q_match": true,
+  "A4_1234": "91/5",
+  "A4_ward_kk_bcj_ok": true,
+  "ladder3_all_out_d4": "38779331/28125",
+  "ladder3_all_out_c3": "2448/3125",
+  "ladder3_all_in_d4": "38779331/28125",
+  "ladder3_all_in_c3": "2448/3125",
+  "ladder3_xi_ok": true,
+  "ladder3_cubic_d_ok": true,
+  "ladder3_scalar_c3_ok": true
+}

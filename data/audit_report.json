@@ -1,0 +1,422 @@
+{
+  "audit_type": "dynamic_primary_source_pdf_audit",
+  "n_checked_by_calculation": 12,
+  "n_flagged": 1,
+  "n_manual_reading_only": 16,
+  "checked_by_calculation": [
+    {
+      "id": "AUD-01",
+      "source": "arXiv:2312.04319v2 (JHEP 02 (2024) 199)",
+      "location": "Sec. 3.1, Fig. 5 (p. 8)",
+      "claim": "Clean cubic topologies for 2-loop 4-gluon pure YM amplitude",
+      "printed_value": 14,
+      "computed_value": 14,
+      "abs_diff": 0,
+      "rel_diff": 0.0,
+      "flagged": false,
+      "note": "Cross-checked independently in C++17 (crosscheck_cpp.json)."
+    },
+    {
+      "id": "AUD-02",
+      "source": "arXiv:2312.04319v2 anc/1-Numerators.m",
+      "location": "symmetryfactors list",
+      "claim": "Full automorphism symmetry factors S_i (allowing ext-leg perms) of 14 two-loop topologies",
+      "printed_value": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        8,
+        8,
+        8,
+        8,
+        16,
+        16,
+        32
+      ],
+      "computed_value": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        8,
+        8,
+        8,
+        8,
+        16,
+        16,
+        32
+      ],
+      "abs_diff": 0,
+      "rel_diff": 0.0,
+      "flagged": false,
+      "note": "Note: S_i counts full graph automorphisms including external-leg permutations and parallel-edge flips."
+    },
+    {
+      "id": "AUD-03",
+      "source": "arXiv:2312.04319v2",
+      "location": "Sec. 3.1 & 4.1, Fig. 8 (p. 7, 11-12)",
+      "claim": "Two-loop 4-gluon global masters = 2; cut-(a) topologies = 6 with 1 deformation master",
+      "printed_value": [
+        2,
+        6,
+        1
+      ],
+      "computed_value": [
+        2,
+        6,
+        1
+      ],
+      "abs_diff": 0,
+      "rel_diff": 0.0,
+      "flagged": false,
+      "note": ""
+    },
+    {
+      "id": "AUD-04",
+      "source": "arXiv:2312.04319v2",
+      "location": "Sec. 3.1 (p. 9), Sec. 4.2 Eqs. (4.8),(4.11),(4.15)",
+      "claim": "Two-loop 4-gluon monomial counts: 2 masters=20020; Delta1 [1]=66, [2]=352, [3]=256",
+      "printed_value": [
+        20020,
+        66,
+        352,
+        256
+      ],
+      "computed_value": [
+        20020,
+        66,
+        352,
+        256
+      ],
+      "abs_diff": 0,
+      "rel_diff": 0.0,
+      "flagged": false,
+      "note": ""
+    },
+    {
+      "id": "AUD-05",
+      "source": "arXiv:2410.17041v1 (JHEP 02 (2025) 011)",
+      "location": "Sec. 1 & 3.1, Fig. 3 (p. 2, 8)",
+      "claim": "Clean cubic topologies for 3-loop pure YM Sudakov form factor",
+      "printed_value": 58,
+      "computed_value": 58,
+      "abs_diff": 0,
+      "rel_diff": 0.0,
+      "flagged": false,
+      "note": "Cross-checked independently in C++17."
+    },
+    {
+      "id": "AUD-06",
+      "source": "arXiv:2410.17041v1 anc/Numerators.m",
+      "location": "symmetryfactors list",
+      "claim": "Full automorphism symmetry factors S_i of all 58 three-loop Sudakov topologies",
+      "printed_value": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        16,
+        16
+      ],
+      "computed_value": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        16,
+        16
+      ],
+      "abs_diff": 0,
+      "rel_diff": 0.0,
+      "flagged": false,
+      "note": ""
+    },
+    {
+      "id": "AUD-07",
+      "source": "arXiv:2410.17041v1",
+      "location": "Sec. 3.1 (p. 9), Sec. 4.1 (p. 13), Sec. 4.2 (p. 16)",
+      "claim": "Sudakov monomial counts: n[1]=1820, n[2]=7280, per-master=9100, 3-master=27300, D1[1]=13, D1[2]=400",
+      "printed_value": [
+        1820,
+        7280,
+        9100,
+        27300,
+        13,
+        400
+      ],
+      "computed_value": [
+        1820,
+        7280,
+        9100,
+        27300,
+        13,
+        400
+      ],
+      "abs_diff": 0,
+      "rel_diff": 0.0,
+      "flagged": false,
+      "note": "Nuance: 400 = 2*208 - 16 overlap of terms divisible by l2^2 l3^2 l4^2 (not 2*200 disjoint monomials); printed text says '200 independent monomials, 400 free parameters'."
+    },
+    {
+      "id": "AUD-08",
+      "source": "arXiv:2410.17041v1",
+      "location": "Sec. 5 Eq. (5.3) & App. B Eq. (B.1) (p. 22, 26-27)",
+      "claim": "All 31 basis terms S_1^[2]..S_31^[2] preserve vertical-flip symmetry and carry l2^2 or l3^2",
+      "printed_value": [
+        31,
+        0,
+        0
+      ],
+      "computed_value": [
+        31,
+        0,
+        0
+      ],
+      "abs_diff": 0,
+      "rel_diff": 0.0,
+      "flagged": false,
+      "note": "Flags immediately if any printed Appendix B term breaks symmetry or lacks l2^2/l3^2 divisibility."
+    },
+    {
+      "id": "AUD-09",
+      "source": "arXiv:2312.04319v2",
+      "location": "Sec. 5 Eq. (5.2) (p. 20)",
+      "claim": "Horizontal and vertical flip symmetry (Eq. 3.6) of all three parts of printed Eq. (5.2)",
+      "printed_value": [],
+      "computed_value": [],
+      "abs_diff": 0,
+      "rel_diff": 0.0,
+      "flagged": false,
+      "note": "Non-empty list flags a genuine momentum-label/sign mismatch in our transcription or the printed Eq. (5.2) terms!"
+    },
+    {
+      "id": "AUD-10",
+      "source": "Internal Python/SymPy vs ISO C++17 (-Werror)",
+      "location": "data/results_t1..t4.json vs data/crosscheck_cpp.json",
+      "claim": "Exact rational and combinatorial agreement across independent implementations",
+      "printed_value": [],
+      "computed_value": [],
+      "abs_diff": 0,
+      "rel_diff": 0.0,
+      "flagged": false,
+      "note": ""
+    },
+    {
+      "id": "AUD-11",
+      "source": "arXiv:2410.17041v1",
+      "location": "Sec. 3.1, Fig. 4 & App. A (p. 7, 9, 24-25)",
+      "claim": "Existence of a 3-master generating set among bubble-free topologies for all 58 Sudakov graphs",
+      "printed_value": true,
+      "computed_value": true,
+      "abs_diff": 0,
+      "rel_diff": 0.0,
+      "flagged": false,
+      "note": "Found explicit 3-master set: [2, 23, 46]."
+    },
+    {
+      "id": "AUD-12",
+      "source": "arXiv:2312.04319v2 & arXiv:1510.03448v1",
+      "location": "2312.04319v2 fn. 4 (p. 10) vs 1510.03448v1 (120,904 total at L=2)",
+      "claim": "3-loop 4-gluon dim-8 local ansatz exceeds 1e6 parameters even for just 2 masters",
+      "printed_value": true,
+      "computed_value": false,
+      "abs_diff": 1,
+      "rel_diff": 1.0,
+      "flagged": true,
+      "note": "Exact single-master dim-8 count = 255,510; 2 masters = 511,020; naive 95-topology cut-only ansatz = 24,273,450."
+    }
+  ],
+  "manual_reading_only": [
+    {
+      "id": "MAN-01",
+      "source": "arXiv:2410.17041v1 / JHEP 02 (2025) 011 (10.1007/JHEP02(2025)011)",
+      "note": "Card source. Authors: Z. Li, G. Yang, G. Zhu (submitted 22 Oct 2024; JHEP published 4 Feb 2025). Solves 3-loop pure YM Sudakov form factor (58 topologies, 3 global masters, 1 deformation master, 20 deformed topologies in Fig. 19, 2918 final free params: 742 in N[1] + 2176 in N[2]). Sec. 5 Fig. 23 conjectures planar triple box & planar tennis court as two deformation masters for 3-loop 4-gluon pure YM amplitude."
+    },
+    {
+      "id": "MAN-02",
+      "source": "arXiv:2312.04319v2 / JHEP 02 (2024) 199 (10.1007/JHEP02(2024)199)",
+      "note": "Z. Li & G. Yang (28 Feb 2024). Minimal deformation for 2-loop 4-gluon pure YM: 14 topologies, 2 global masters (1382 sym params -> 398 passing cuts (b),(c)), cut-(a) deformed via 1 master (double box), 3 spanning cuts."
+    },
+    {
+      "id": "MAN-03",
+      "source": "arXiv:1510.03448v1 (Phys. Rev. D 93, 105015, 2016)",
+      "note": "Z. Bern, S. Davies, J. Nohle. Relaxes CK duality to hold only on unitarity cuts for 2-loop 4-gluon pure YM in D dimensions (120,904 ansatz params -> 28,204 after symmetry -> 6,322 final params per Li & Yang 2312.04319v2)."
+    },
+    {
+      "id": "MAN-04",
+      "source": "arXiv:2309.16558v1 (JHEP 03, 163, 2024)",
+      "note": "A. Edison, J. Mangan, N. H. Pavao. Exhaustive local bootstrap proves no globally color-dual local representation for 2-loop 4-gluon pure YM, pinpointing failure to the bowtie cut."
+    },
+    {
+      "id": "MAN-05",
+      "source": "arXiv:2608.05973 (Aug 2026)",
+      "note": "Z. Cai, Z. Li, G. Yang, G. Zhu. Constructs 3-loop 5-point CK-dual integrand in N=4 SYM and N=8 SUGRA (D_c=6 UV pole); does NOT solve 3-loop 4-gluon pure non-supersymmetric YM, confirming PC-2343 remains open as of late 2026."
+    },
+    {
+      "id": "MAN-06",
+      "source": "arXiv:0805.3993v2 (Phys. Rev. D 78, 085011, 2008)",
+      "note": "Z. Bern, J. J. M. Carrasco, H. Johansson. Introduces tree-level BCJ color-kinematics duality, KK/BCJ amplitude relations, and double-copy structure."
+    },
+    {
+      "id": "MAN-07",
+      "source": "arXiv:1004.0476 (Phys. Rev. Lett. 105, 061602, 2010)",
+      "note": "Z. Bern, J. J. M. Carrasco, H. Johansson. Loop-level BCJ conjecture tested on 3-loop 4-point N=4 SYM using 25 cubic topologies (mixing into 9 N=4 topologies) and double-copied to N=8 SUGRA."
+    },
+    {
+      "id": "MAN-08",
+      "source": "arXiv:1004.0693 (Phys. Rev. D 82, 065003, 2010)",
+      "note": "Z. Bern, T. Dennen, Y.-t. Huang, M. Kiermaier. Field-theory double copy proof from color-dual gauge numerators."
+    },
+    {
+      "id": "MAN-09",
+      "source": "arXiv:0808.4112 (Phys. Rev. D 78, 105019, 2008)",
+      "note": "Z. Bern, J. J. M. Carrasco, L. J. Dixon, H. Johansson, R. Roiban. Three-loop four-point N=8 SUGRA via maximal cuts (9 topologies, planar triple box & tennis court + non-planar partners)."
+    },
+    {
+      "id": "MAN-10",
+      "source": "arXiv:hep-th/0702112 (Phys. Rev. Lett. 98, 161303, 2007)",
+      "note": "Z. Bern et al. Three-loop super-finiteness of N=8 supergravity in D=4."
+    },
+    {
+      "id": "MAN-11",
+      "source": "arXiv:1008.3327 & arXiv:1201.5366v2 (Phys. Rev. D 82/85)",
+      "note": "Four-loop four-point N=4 SYM CK-dual construction from just two planar master graphs."
+    },
+    {
+      "id": "MAN-12",
+      "source": "arXiv:1303.6605 (Phys. Rev. D 92, 045041, 2015)",
+      "note": "Z. Bern, S. Davies, T. Dennen, Y.-t. Huang, J. Nohle. Pure YM CK-dual integrands at 1 loop (all D) and 2 loops (all-plus 4D helicity)."
+    },
+    {
+      "id": "MAN-13",
+      "source": "arXiv:2204.09407 (Commun. Theor. Phys. 74, 065203, 2022)",
+      "note": "Z. Li, G. Yang, J. Zhang. Two-loop pure YM Sudakov form factor CK duality (predecessor to 2410.17041)."
+    },
+    {
+      "id": "MAN-14",
+      "source": "arXiv:2408.06686v2 & arXiv:2408.07780 (Aug/Nov 2024)",
+      "note": "Global nonplanar loop-integrand bases (Bern et al.) and color-dual cut tiling (Carrasco et al.), complementary non-deformation approaches."
+    },
+    {
+      "id": "MAN-15",
+      "source": "arXiv:1909.01358 (BCJ review)",
+      "note": "Z. Bern, J. J. M. Carrasco, M. Chiodaroli, H. Johansson, R. Roiban. Comprehensive review of color-kinematics duality and the double copy."
+    },
+    {
+      "id": "MAN-16",
+      "source": "Correction note (caught during fetch)",
+      "note": "arXiv:0708.2473 was an unrelated cond-mat.mes-hall paper (Qin & Williams, RF point-contact electrometer) and was deleted before extraction; replaced by verified hep-th/0702112 and 0808.4112."
+    }
+  ]
+}

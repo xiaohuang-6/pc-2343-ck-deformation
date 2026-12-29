@@ -1,0 +1,882 @@
+{
+  "theorem": "Theorem 5: Exact verdict on PC-2343 (TB & TC as two independent master deformations)",
+  "elapsed_s": 1.242,
+  "nbt_16_classification": {
+    "total": 16,
+    "n_1pi": 10,
+    "n_1pi_nonzero_color": 9,
+    "n_1pi_zero_color": 1,
+    "n_1pr_massive": 6,
+    "graphs": [
+      {
+        "id": 8,
+        "S_full": 8,
+        "S_int": 2,
+        "is_1pi": false,
+        "is_amp_planar": false,
+        "color_zero_sun": true,
+        "zero_color_aut": true,
+        "label": ""
+      },
+      {
+        "id": 14,
+        "S_full": 4,
+        "S_int": 1,
+        "is_1pi": false,
+        "is_amp_planar": true,
+        "color_zero_sun": false,
+        "zero_color_aut": false,
+        "label": ""
+      },
+      {
+        "id": 17,
+        "S_full": 4,
+        "S_int": 1,
+        "is_1pi": false,
+        "is_amp_planar": false,
+        "color_zero_sun": false,
+        "zero_color_aut": false,
+        "label": ""
+      },
+      {
+        "id": 28,
+        "S_full": 32,
+        "S_int": 4,
+        "is_1pi": false,
+        "is_amp_planar": false,
+        "color_zero_sun": true,
+        "zero_color_aut": true,
+        "label": ""
+      },
+      {
+        "id": 43,
+        "S_full": 4,
+        "S_int": 2,
+        "is_1pi": false,
+        "is_amp_planar": false,
+        "color_zero_sun": true,
+        "zero_color_aut": true,
+        "label": ""
+      },
+      {
+        "id": 51,
+        "S_full": 2,
+        "S_int": 1,
+        "is_1pi": false,
+        "is_amp_planar": false,
+        "color_zero_sun": false,
+        "zero_color_aut": false,
+        "label": ""
+      },
+      {
+        "id": 60,
+        "S_full": 4,
+        "S_int": 1,
+        "is_1pi": true,
+        "is_amp_planar": true,
+        "color_zero_sun": false,
+        "zero_color_aut": false,
+        "label": "TB"
+      },
+      {
+        "id": 67,
+        "S_full": 1,
+        "S_int": 1,
+        "is_1pi": true,
+        "is_amp_planar": false,
+        "color_zero_sun": false,
+        "zero_color_aut": false,
+        "label": ""
+      },
+      {
+        "id": 71,
+        "S_full": 4,
+        "S_int": 2,
+        "is_1pi": true,
+        "is_amp_planar": false,
+        "color_zero_sun": true,
+        "zero_color_aut": true,
+        "label": ""
+      },
+      {
+        "id": 73,
+        "S_full": 8,
+        "S_int": 1,
+        "is_1pi": true,
+        "is_amp_planar": false,
+        "color_zero_sun": false,
+        "zero_color_aut": false,
+        "label": ""
+      },
+      {
+        "id": 77,
+        "S_full": 4,
+        "S_int": 1,
+        "is_1pi": true,
+        "is_amp_planar": false,
+        "color_zero_sun": false,
+        "zero_color_aut": false,
+        "label": ""
+      },
+      {
+        "id": 85,
+        "S_full": 8,
+        "S_int": 1,
+        "is_1pi": true,
+        "is_amp_planar": false,
+        "color_zero_sun": false,
+        "zero_color_aut": false,
+        "label": ""
+      },
+      {
+        "id": 87,
+        "S_full": 2,
+        "S_int": 1,
+        "is_1pi": true,
+        "is_amp_planar": true,
+        "color_zero_sun": false,
+        "zero_color_aut": false,
+        "label": "TC"
+      },
+      {
+        "id": 90,
+        "S_full": 2,
+        "S_int": 1,
+        "is_1pi": true,
+        "is_amp_planar": false,
+        "color_zero_sun": false,
+        "zero_color_aut": false,
+        "label": ""
+      },
+      {
+        "id": 93,
+        "S_full": 2,
+        "S_int": 1,
+        "is_1pi": true,
+        "is_amp_planar": false,
+        "color_zero_sun": false,
+        "zero_color_aut": false,
+        "label": ""
+      },
+      {
+        "id": 94,
+        "S_full": 16,
+        "S_int": 2,
+        "is_1pi": true,
+        "is_amp_planar": false,
+        "color_zero_sun": false,
+        "zero_color_aut": false,
+        "label": ""
+      }
+    ]
+  },
+  "extra_sun_zero_color_without_aut": [
+    {
+      "id": 12,
+      "S_full": 8,
+      "is_1pi": false,
+      "n_bubbles": 1,
+      "has_triangle": false,
+      "is_dressed_L2_2": true,
+      "dressing": "internal_bubble_insertion",
+      "bubble_verts": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": 13,
+      "S_full": 4,
+      "is_1pi": false,
+      "n_bubbles": 0,
+      "has_triangle": true,
+      "is_dressed_L2_2": true,
+      "dressing": "internal_triangle_insertion",
+      "triangle_verts": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": 48,
+      "S_full": 4,
+      "is_1pi": false,
+      "n_bubbles": 1,
+      "has_triangle": false,
+      "is_dressed_L2_2": true,
+      "dressing": "internal_bubble_insertion",
+      "bubble_verts": [
+        10,
+        11
+      ]
+    }
+  ],
+  "sudakov_2410_master_audit": {
+    "greedy_2_masters": [
+      {
+        "id": 23,
+        "S_full": 1,
+        "is_1pi": true,
+        "is_amp_planar": true,
+        "n_bubbles": 0,
+        "has_triangle": true,
+        "zero_color": false
+      },
+      {
+        "id": 46,
+        "S_full": 2,
+        "is_1pi": true,
+        "is_amp_planar": true,
+        "n_bubbles": 0,
+        "has_triangle": false,
+        "zero_color": false
+      }
+    ],
+    "bubble_free_3_masters": [
+      {
+        "id": 2,
+        "S_full": 4,
+        "is_1pi": false,
+        "is_amp_planar": true,
+        "n_bubbles": 0,
+        "has_triangle": true
+      },
+      {
+        "id": 23,
+        "S_full": 1,
+        "is_1pi": true,
+        "is_amp_planar": true,
+        "n_bubbles": 0,
+        "has_triangle": true
+      },
+      {
+        "id": 46,
+        "S_full": 2,
+        "is_1pi": true,
+        "is_amp_planar": true,
+        "n_bubbles": 0,
+        "has_triangle": false
+      }
+    ],
+    "explanation": "Topology-level greedy rewrite spanning finds 2 bubble/triangle-containing masters [23, 46]; restricting to bubble-free symmetric masters recovers a 3-master basis matching 2410.17041 Fig. 4."
+  },
+  "cut_inheritance_classification": {
+    "n_total_no_A3_cuts": 22,
+    "n_cut_a_inherited": 1,
+    "n_genuinely_3loop_non_inherited": 21,
+    "cuts": [
+      {
+        "cut": "E4_B2[A4(0e)+A8(4e)|0-1x4]",
+        "n_topos": 67,
+        "TB": true,
+        "TC": true,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E4_B2[A6(2e)+A6(2e)|0-1x4]",
+        "n_topos": 65,
+        "TB": true,
+        "TC": true,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E4_B2[A5(1e)+A7(3e)|0-1x4]",
+        "n_topos": 63,
+        "TB": true,
+        "TC": true,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E5_B3[A4(1e)+A5(1e)+A5(2e)|0-1x2,0-2x1,1-2x2]",
+        "n_topos": 52,
+        "TB": true,
+        "TC": true,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E5_B3[A4(0e)+A4(2e)+A6(2e)|0-1x1,0-2x3,1-2x1]",
+        "n_topos": 49,
+        "TB": true,
+        "TC": true,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E5_B3[A4(1e)+A6(1e)+A4(2e)|0-1x3,1-2x2]",
+        "n_topos": 46,
+        "TB": true,
+        "TC": true,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E5_B3[A4(1e)+A6(2e)+A4(1e)|0-1x2,0-2x1,1-2x2]",
+        "n_topos": 45,
+        "TB": true,
+        "TC": true,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E5_B3[A4(0e)+A4(1e)+A6(3e)|0-1x2,0-2x2,1-2x1]",
+        "n_topos": 42,
+        "TB": false,
+        "TC": true,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E5_B3[A4(0e)+A5(2e)+A5(2e)|0-1x2,0-2x2,1-2x1]",
+        "n_topos": 41,
+        "TB": true,
+        "TC": true,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E5_B3[A5(1e)+A4(2e)+A5(1e)|0-1x1,0-2x3,1-2x1]",
+        "n_topos": 41,
+        "TB": true,
+        "TC": true,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E5_B3[A5(0e)+A4(2e)+A5(2e)|0-1x2,0-2x3]",
+        "n_topos": 33,
+        "TB": true,
+        "TC": true,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E5_B3[A4(0e)+A5(1e)+A5(3e)|0-1x3,0-2x1,1-2x1]",
+        "n_topos": 18,
+        "TB": false,
+        "TC": false,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E5_B3[A5(0e)+A4(1e)+A5(3e)|0-1x3,0-2x2]",
+        "n_topos": 10,
+        "TB": false,
+        "TC": false,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E5_B3[A4(0e)+A6(4e)+A4(0e)|0-1x1,0-2x3,1-2x1]",
+        "n_topos": 8,
+        "TB": false,
+        "TC": false,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E6_B4[A4(0e)+A4(1e)+A4(1e)+A4(2e)|0-1x1,0-2x2,0-3x1,1-2x1,1-3x1]",
+        "n_topos": 27,
+        "TB": false,
+        "TC": true,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E6_B4[A4(0e)+A4(1e)+A4(2e)+A4(1e)|0-1x1,0-2x2,0-3x1,1-3x2]",
+        "n_topos": 16,
+        "TB": true,
+        "TC": false,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E6_B4[A4(0e)+A4(1e)+A4(2e)+A4(1e)|0-1x2,0-3x2,1-2x1,2-3x1]",
+        "n_topos": 14,
+        "TB": false,
+        "TC": true,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E6_B4[A4(0e)+A4(2e)+A4(0e)+A4(2e)|0-1x1,0-2x2,0-3x1,1-2x1,2-3x1]",
+        "n_topos": 12,
+        "TB": true,
+        "TC": false,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E6_B4[A4(1e)+A4(1e)+A4(1e)+A4(1e)|0-1x1,0-2x2,1-3x2,2-3x1]",
+        "n_topos": 11,
+        "TB": true,
+        "TC": false,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E6_B4[A4(0e)+A4(2e)+A4(2e)+A4(0e)|0-1x2,0-3x2,2-3x2]",
+        "n_topos": 10,
+        "TB": true,
+        "TC": false,
+        "cut_a_inherited": true
+      },
+      {
+        "cut": "E6_B4[A4(0e)+A4(2e)+A4(2e)+A4(0e)|0-1x1,0-3x3,1-2x1,2-3x1]",
+        "n_topos": 6,
+        "TB": false,
+        "TC": false,
+        "cut_a_inherited": false
+      },
+      {
+        "cut": "E6_B4[A4(1e)+A4(1e)+A4(1e)+A4(1e)|0-1x1,0-2x1,0-3x1,1-2x1,1-3x1,2-3x1]",
+        "n_topos": 6,
+        "TB": false,
+        "TC": false,
+        "cut_a_inherited": false
+      }
+    ]
+  },
+  "minimal_pair_L_union_CTC": {
+    "cut_L": "E6_B4[A4(0e)+A4(2e)+A4(2e)+A4(0e)|0-1x2,0-3x2,2-3x2]",
+    "cut_TC": "E6_B4[A4(0e)+A4(1e)+A4(2e)+A4(1e)|0-1x2,0-3x2,1-2x1,2-3x1]",
+    "T_L_size": 10,
+    "T_TC_size": 14,
+    "overlap_size": 0,
+    "T_union_size": 24,
+    "T_planar_size": 22,
+    "T_nonplanar_size": 2,
+    "T_nonplanar_ids": [
+      17,
+      90
+    ],
+    "n_allowed_triples": 37,
+    "triples_touching_TB": [
+      [
+        6,
+        60,
+        60
+      ],
+      [
+        60,
+        60,
+        74
+      ]
+    ],
+    "triples_touching_TC": [
+      [
+        14,
+        87,
+        87
+      ],
+      [
+        56,
+        87,
+        90
+      ],
+      [
+        87,
+        89,
+        90
+      ]
+    ],
+    "connected_components_all": [
+      [
+        2,
+        4,
+        6,
+        19,
+        22,
+        26,
+        31,
+        60,
+        74,
+        82
+      ],
+      [
+        10,
+        11,
+        14,
+        16,
+        17,
+        45,
+        47,
+        56,
+        57,
+        80,
+        81,
+        87,
+        89,
+        90
+      ]
+    ],
+    "connected_components_planar_only": [
+      [
+        2,
+        4,
+        6,
+        19,
+        22,
+        26,
+        31,
+        60,
+        74,
+        82
+      ],
+      [
+        10,
+        11,
+        14,
+        16,
+        45,
+        47,
+        56,
+        57,
+        80,
+        81,
+        87,
+        89
+      ]
+    ],
+    "TB_in_cl_TC_np0": false,
+    "TC_in_cl_TB_np0": false,
+    "strict_closure_TB_TC_size": 12,
+    "strict_missing_planar_ids": [
+      10,
+      11,
+      16,
+      45,
+      47,
+      56,
+      57,
+      80,
+      81,
+      89
+    ],
+    "strict_missing_nonplanar_ids": [
+      17,
+      90
+    ],
+    "np0_closure_TB_TC_covers_all_22_planar": true,
+    "np0_derivation_steps_count": 20,
+    "np0_derivation_dag_sample": [
+      {
+        "derived": 6,
+        "from_triple": [
+          6,
+          60,
+          60
+        ]
+      },
+      {
+        "derived": 14,
+        "from_triple": [
+          14,
+          87,
+          87
+        ]
+      },
+      {
+        "derived": 56,
+        "from_triple": [
+          56,
+          87,
+          90
+        ]
+      },
+      {
+        "derived": 74,
+        "from_triple": [
+          60,
+          60,
+          74
+        ]
+      },
+      {
+        "derived": 82,
+        "from_triple": [
+          74,
+          74,
+          82
+        ]
+      },
+      {
+        "derived": 89,
+        "from_triple": [
+          87,
+          89,
+          90
+        ]
+      },
+      {
+        "derived": 4,
+        "from_triple": [
+          4,
+          6,
+          6
+        ]
+      },
+      {
+        "derived": 22,
+        "from_triple": [
+          6,
+          6,
+          22
+        ]
+      },
+      {
+        "derived": 31,
+        "from_triple": [
+          6,
+          6,
+          31
+        ]
+      },
+      {
+        "derived": 16,
+        "from_triple": [
+          14,
+          16,
+          17
+        ]
+      },
+      {
+        "derived": 45,
+        "from_triple": [
+          14,
+          17,
+          45
+        ]
+      },
+      {
+        "derived": 47,
+        "from_triple": [
+          16,
+          16,
+          47
+        ]
+      },
+      {
+        "derived": 19,
+        "from_triple": [
+          19,
+          22,
+          22
+        ]
+      },
+      {
+        "derived": 57,
+        "from_triple": [
+          56,
+          56,
+          57
+        ]
+      },
+      {
+        "derived": 81,
+        "from_triple": [
+          56,
+          56,
+          81
+        ]
+      },
+      {
+        "derived": 80,
+        "from_triple": [
+          57,
+          57,
+          80
+        ]
+      },
+      {
+        "derived": 2,
+        "from_triple": [
+          2,
+          4,
+          4
+        ]
+      },
+      {
+        "derived": 10,
+        "from_triple": [
+          10,
+          47,
+          47
+        ]
+      },
+      {
+        "derived": 11,
+        "from_triple": [
+          11,
+          45,
+          45
+        ]
+      },
+      {
+        "derived": 26,
+        "from_triple": [
+          19,
+          19,
+          26
+        ]
+      }
+    ],
+    "exact_min_masters_without_np0": {
+      "size": 3,
+      "set": [
+        56,
+        60,
+        87
+      ]
+    },
+    "span_with_one_nonplanar_master": {
+      "17": {
+        "covered": 18,
+        "covers_all_24": false,
+        "missing": [
+          56,
+          57,
+          80,
+          81,
+          89,
+          90
+        ]
+      },
+      "90": {
+        "covered": 24,
+        "covers_all_24": true,
+        "missing": []
+      }
+    },
+    "divisibility_TB_all_20_other_cuts": {
+      "n_sat_witnesses": 35,
+      "n_usable_int_edges": 4,
+      "edges_cut_in_all_target_realizations": [
+        5,
+        6,
+        8,
+        9,
+        11,
+        12
+      ],
+      "single_edge_hitters": [],
+      "min_hitting_set_size": 2,
+      "min_hitting_set_eids": [
+        10,
+        13
+      ],
+      "min_hitting_set_edges": [
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "min_mass_dim_factor_2k": 4
+    },
+    "divisibility_TC_all_20_other_cuts": {
+      "n_sat_witnesses": 47,
+      "n_usable_int_edges": 4,
+      "edges_cut_in_all_target_realizations": [
+        5,
+        6,
+        8,
+        10,
+        11,
+        12
+      ],
+      "single_edge_hitters": [],
+      "min_hitting_set_size": null,
+      "min_hitting_set_eids": null,
+      "min_hitting_set_edges": null,
+      "min_mass_dim_factor_2k": null
+    },
+    "divisibility_TB_other_E6_cuts": {
+      "n_sat_witnesses": 4,
+      "n_usable_int_edges": 4,
+      "edges_cut_in_all_target_realizations": [
+        5,
+        6,
+        8,
+        9,
+        11,
+        12
+      ],
+      "single_edge_hitters": [],
+      "min_hitting_set_size": 2,
+      "min_hitting_set_eids": [
+        4,
+        13
+      ],
+      "min_hitting_set_edges": [
+        [
+          4,
+          5
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "min_mass_dim_factor_2k": 4
+    },
+    "divisibility_TC_other_E6_cuts": {
+      "n_sat_witnesses": 2,
+      "n_usable_int_edges": 4,
+      "edges_cut_in_all_target_realizations": [
+        5,
+        6,
+        8,
+        10,
+        11,
+        12
+      ],
+      "single_edge_hitters": [
+        13
+      ],
+      "min_hitting_set_size": 1,
+      "min_hitting_set_eids": [
+        13
+      ],
+      "min_hitting_set_edges": [
+        [
+          10,
+          11
+        ]
+      ],
+      "min_mass_dim_factor_2k": 2
+    },
+    "B4_E6_union_summary": {
+      "n_cuts": 6,
+      "T_size": 68,
+      "T_pl": 46,
+      "T_np": 22,
+      "strict_cl_TB_TC": 12,
+      "strict_pl_missing": 34,
+      "np0_cl_TB_TC_covers_all_planar": true
+    }
+  },
+  "ladder_dL_scaling_80dps": [
+    {
+      "L": 1,
+      "leading_dL_coeff": "1",
+      "leading_dL_coeff_80dps": "1.000000000000000000000000",
+      "full_at_d4": "214/25",
+      "full_at_d4_80dps": "[8.560000000000000000000000 +/- 3e-28]",
+      "dm2_pow_L_over_full_d4": 0.2336448598130841,
+      "arb_radius": 7.239601750449622e-82
+    },
+    {
+      "L": 2,
+      "leading_dL_coeff": "248/1625",
+      "leading_dL_coeff_80dps": "[0.1526153846153846153846154 +/- 1.54e-26]",
+      "full_at_d4": "217292/1625",
+      "full_at_d4_80dps": "[133.7181538461538461538462 +/- 4.62e-23]",
+      "dm2_pow_L_over_full_d4": 0.004565285422380943,
+      "arb_radius": 2.5334257825854934e-83
+    },
+    {
+      "L": 3,
+      "leading_dL_coeff": "2448/3125",
+      "leading_dL_coeff_80dps": "[0.7833600000000000000000000 +/- 3e-30]",
+      "full_at_d4": "38779331/28125",
+      "full_at_d4_80dps": "[1378.820657777777777777778 +/- 2.23e-22]",
+      "dm2_pow_L_over_full_d4": 0.00454510161611607,
+      "arb_radius": 2.146993999889897e-83
+    }
+  ],
+  "verdict_summary": {
+    "answer_if_nonplanar_deformations_set_to_zero": "YES (independent 2-master generating basis for all planar topologies in all 13/13 LADDER+TC pairs; 0 forced non-planar collisions in L u C_TC)",
+    "answer_without_setting_nonplanar_zero": "NO (strict closure leaves 10 planar + 2 non-planar missing in L u C_TC; exact minimum full-set master count = 3)",
+    "full_offshell_integrand_constructed": false,
+    "note": "Exact full-color local d-dim off-shell 3-loop 4-gluon integrand N_i = n_i + Delta_i (millions of dim-8 ansatz parameters) remains open; cut-leakage propagator divisibility also restricts residual mass dimension of Delta_TB, Delta_TC."
+  }
+}

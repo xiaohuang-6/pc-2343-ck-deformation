@@ -1,0 +1,345 @@
+{
+  "theorem": "Theorem 1: Complete cubic topology, planarity, symmetry-factor, and SU(N_c) color classification",
+  "elapsed_s": 4.195,
+  "benchmarks": {
+    "L1_m4": {
+      "count": 3,
+      "S_int_sorted": [
+        1,
+        1,
+        2
+      ],
+      "jacobi_closure": {
+        "clean_triples": 8,
+        "excluded_forbidden_triples": 4,
+        "missing": 0
+      },
+      "color_rank_sun": {
+        "n_distinct_color_vectors": 9,
+        "n_trace_structures": 9,
+        "rank_over_Q_Nc_monomials": 3,
+        "rank_Nc3": 3,
+        "rank_Nc4": 3,
+        "rank_Nc7": 3
+      },
+      "color_rank_su2": {
+        "n_labeled": 12,
+        "rank": 3
+      }
+    },
+    "L2_m4_2312_04319": {
+      "count": 14,
+      "n_1pi": 4,
+      "n_amp_planar": 12,
+      "n_zero_color_aut": 1,
+      "n_zero_color_sun": 1,
+      "S_full_sorted": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        8,
+        8,
+        8,
+        8,
+        16,
+        16,
+        32
+      ],
+      "S_full_matches_2312_04319": true,
+      "jacobi_closure": {
+        "clean_triples": 71,
+        "excluded_forbidden_triples": 27,
+        "missing": 0
+      },
+      "color_jacobi": {
+        "checked": 71,
+        "failed": 0
+      },
+      "color_rank_sun": {
+        "n_distinct_color_vectors": 30,
+        "n_trace_structures": 9,
+        "rank_over_Q_Nc_monomials": 5,
+        "rank_Nc3": 5,
+        "rank_Nc4": 5,
+        "rank_Nc7": 5
+      },
+      "color_rank_su2": {
+        "n_labeled": 96,
+        "rank": 3
+      }
+    },
+    "L3_m2q_2410_17041": {
+      "count": 58,
+      "n_1pi": 35,
+      "n_amp_planar": 47,
+      "n_zero_color_aut": 6,
+      "S_full_sorted": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        16,
+        16
+      ],
+      "S_full_matches_2410_17041": true,
+      "jacobi_closure": {
+        "clean_triples": 374,
+        "excluded_forbidden_triples": 148,
+        "missing": 0
+      }
+    }
+  },
+  "pc2343_L3_m4": {
+    "total_clean": 95,
+    "raw_multigraphs_add_loop": 162,
+    "raw_multigraphs_add_leg": 162,
+    "two_generator_routes_exact_match": true,
+    "n_1pi": 34,
+    "n_1pr_massive": 61,
+    "n_amp_planar": 69,
+    "n_amp_nonplanar": 26,
+    "n_graph_planar": 95,
+    "n_zero_color_aut": 8,
+    "n_zero_color_sun": 11,
+    "n_bubble_free": 45,
+    "n_bubble_free_1pi": 20,
+    "n_bubble_free_triangle_free": 16,
+    "n_bubble_free_triangle_free_amp_planar": 3,
+    "bubble_count_histogram": {
+      "0": 45,
+      "1": 36,
+      "2": 13,
+      "3": 1
+    },
+    "planar_triple_box": {
+      "id": 60,
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "S_int": 1,
+      "S_full": 4,
+      "is_amp_planar": true
+    },
+    "planar_tennis_court": {
+      "id": 87,
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "S_int": 1,
+      "S_full": 2,
+      "is_amp_planar": true
+    },
+    "nbt_topology_ids": [
+      8,
+      14,
+      17,
+      28,
+      43,
+      51,
+      60,
+      67,
+      71,
+      73,
+      77,
+      85,
+      87,
+      90,
+      93,
+      94
+    ],
+    "color_rank_nbt": {
+      "n_distinct_color_vectors": 48,
+      "n_trace_structures": 9,
+      "rank_over_Q_Nc_monomials": 8,
+      "rank_Nc3": 6,
+      "rank_Nc4": 6,
+      "rank_Nc7": 6
+    },
+    "n_distinct_color_trace_structures_all": 9,
+    "nc_powers_seen_all": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "color_jacobi_checked_first20": {
+      "checked": 153,
+      "failed": 0
+    },
+    "jacobi_closure": {
+      "clean_triples": 739,
+      "excluded_forbidden_triples": 211,
+      "missing": 0
+    },
+    "color_rank_su2_nbt": {
+      "n_labeled": 138,
+      "rank": 3
+    }
+  }
+}
